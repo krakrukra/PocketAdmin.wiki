@@ -2,7 +2,7 @@ The commands used in payload files are mostly the same as in existing [ducky scr
 made for the USB rubber ducky. All commands must be placed at the start of the line and end with  
 a newline character. Any symbol in a payload script that is not ASCII-printable causes the rest of  
 the line to be ignored. Pre-configuration commands, which are "HID\_ONLY\_MODE", "VID ", "PID ",  
-"USE_FINGERPRINTER", "USE_LAYOUT " are documented in a separate wiki page, and placed in a separate file.  
+"USE_FINGERPRINTER", "USE_LAYOUT " are documented in a separate [wiki page](https://github.com/krakrukra/PocketAdmin/wiki/preconfig_commands), and placed in a separate file.  
 
 Here are the differences/extentions to ducky script:  
 
