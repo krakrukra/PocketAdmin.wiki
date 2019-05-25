@@ -19,13 +19,14 @@ and the "DELAY " command only waits for GUI elements to update.
 
 2. "STRING " command only accepts ASCII-printable characters, max length of the  
 string is 400 characters. By default a US-compatible keyboard layout is expected.  
-If you have a different layout you need to change this by "USE_LAYOUT " pre-  
-configuration command, otherwise symbols from script might not be typed correctly.  
-If you want to type a string in a different language and you have a US-compatible  
-layout, you should set the GUI to use your desired language and then use "STRING "  
-command with ASCII symbols that are bound to the same physical keys as the symbols  
-you are trying to print. For example, if GUI is configured to have RU input,  
-"STRING Dtkjcbgtl CNTKC" command will result in "Велосипед СТЕЛС" string typed.  
+If you have a different layout you need to change this by "USE_LAYOUT "  
+pre-configuration command, otherwise symbols from script might not be  
+typed correctly. If you want to type a string in a different language and  
+you have a US-compatible layout, you should set the GUI to use your desired  
+language and then use "STRING " command with ASCII symbols that are bound to  
+the same physical keys as the symbols you are trying to print.  
+For example, if GUI is configured to have RU input, "STRING Dtkjcbgtl CNTKC"  
+command will result in "Велосипед СТЕЛС" string typed.  
 (because you have to press the same key to type 'l' or 'д', same key for 'k' or 'л', etc)  
 
 3. Single ASCII-printable character commands are available, which will type  
@@ -56,9 +57,10 @@ strings can not be more than 6 symbols. That means "DELAY 1234567" is not
 valid, but "DELAY 123456" is.  
 
 7. "REPEAT " command can repeat a block of commands (max block  
-size = 400 characters). "REPEAT\_SIZE " command specifies the number of commands  
-in this block, for example the following script will execute 3 commands  
-right before REPEAT for 11 times (once normally + repeated 10 times):  
+size = 400 characters). "REPEAT\_SIZE " command specifies the number  
+of commands in this block, for example the following script will  
+execute 3 commands right before REPEAT for 11 times  
+(once normally + repeated 10 times):  
 "REPEAT\_SIZE 3"  
 "STRING this command block of 3 commands is repeated"  
 "ENTER"  
