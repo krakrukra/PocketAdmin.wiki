@@ -19,10 +19,10 @@ and the "DELAY " command only waits for GUI elements to update.
 
 2. "STRING " command only accepts ASCII-printable characters, max length of the  
 string is 400 characters. By default a US-compatible keyboard layout is expected.  
-If you have a different layout you need to change this by "USE_LAYOUT "  
-pre-configuration command, otherwise symbols from script might not be typed correctly.  
+If you have a different layout you need to change this by "USE_LAYOUT " pre-  
+configuration command, otherwise symbols from script might not be typed correctly.  
 If you want to type a string in a different language and you have a US-compatible  
-layout, you should set your GUI to use your desired language and then use "STRING "  
+layout, you should set the GUI to use your desired language and then use "STRING "  
 command with ASCII symbols that are bound to the same physical keys as the symbols  
 you are trying to print. For example, if GUI is configured to have RU input,  
 "STRING Dtkjcbgtl CNTKC" command will result in "Велосипед СТЕЛС" string typed.  
@@ -31,15 +31,16 @@ you are trying to print. For example, if GUI is configured to have RU input,
 3. Single ASCII-printable character commands are available, which will type  
 out that character. The appropriate modifiers (left SHIFT and right ALT keys)  
 are applied automatically. That is, both "m" and "M" commands send the same  
-keycode, but for "M" SHIFT modifier will be used. That means you must use lowercase  
-letters for key combos such as "GUI r" ("GUI R" is the same as "GUI SHIFT r").  
+keycode, but for "M" SHIFT modifier will be used. That means you must use  
+lowercase letters for key combos such as "GUI r" ("GUI R" is the same as  
+"GUI SHIFT r").  
 You can, however, add more modifiers, like this: "CTRL SHIFT t" or "GUI CTRL M"  
 
-4. "KEYCODE " command is available, in case you want to send a keystroke by HID keycode  
-(e.g. you might want to print out a non ascii-printable character). It can take decimal  
-or hex number as argument, but hex values must have a 0x prefix. The acceped keycode  
-values are from 0 to 101 (decimal). It is possible to use modifier keys with it,  
-for example: "CTRL SHIFT KEYCODE 23" or "RALT KEYCODE 0x30"  
+4. "KEYCODE " command is available, in case you want to send a keystroke by  
+HID keycode (e.g. you might want to print out a non ascii-printable character).  
+It can take decimal or hex number as argument, but hex values must have  
+a 0x prefix. The acceped keycode values are from 0 to 101 (decimal).  
+It is possible to use modifier keys with it, for example: "CTRL SHIFT KEYCODE 23"  
 
 5. You can use up to 4 modifier key commands on one line, but they only take  
 effect if followed by a a press key command or newline. "GUI ", "WINDOWS ",  
@@ -49,14 +50,15 @@ If you want a modifier key pressed, but no keycode sent along with it, always
 keep a spacebar after the keyword, such as "CTRL ", "ALT " not "CTRL", "ALT"  
 examples: "CTRL ALT DELETE", "CONTROL SHIFT t" or "ALT "  
 
-6. Commands "DEFAULT\_DELAY", "DEFAULTDELAY", "DELAY ", "REPEAT\_SIZE ", "REPEAT ",  
-take numeric arguments (decimal numbers). Length of these decimal strings can not  
-be more than 6 symbols. That means "DELAY 1234567" is not valid, but "DELAY 123456" is.  
+6. Commands "DEFAULT\_DELAY", "DEFAULTDELAY", "DELAY ", "REPEAT\_SIZE ",  
+"REPEAT ", take numeric arguments (decimal numbers). Length of these decimal  
+strings can not be more than 6 symbols. That means "DELAY 1234567" is not  
+valid, but "DELAY 123456" is.  
 
-7. "REPEAT " command can repeat a block of commands (max block size = 400 characters).  
-"REPEAT\_SIZE " command specifies the number of commands in this block, for example  
-the following script will execute 3 commands right before REPEAT for 11 times (once  
-normally + repeated 10 times):  
+7. "REPEAT " command can repeat a block of commands (max block  
+size = 400 characters). "REPEAT\_SIZE " command specifies the number of commands  
+in this block, for example the following script will execute 3 commands  
+right before REPEAT for 11 times (once normally + repeated 10 times):  
 "REPEAT\_SIZE 3"  
 "STRING this command block of 3 commands is repeated"  
 "ENTER"  
