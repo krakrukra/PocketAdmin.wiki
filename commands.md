@@ -19,13 +19,13 @@ hex numbers, **s** for strings or characters.
 
 5. Hex numbers must have 0x prefix when used in scripts,  
 but case of the letters doesn't matter. (0x02ac and 0x02AC are the same)  
-  
+    
   
 ### Below is a complete list of available commands:  
   
 #### special functionality commands:  
 * "REM **s**"   --- skips to the next line, used for comments  
-* "REPEAT_SIZE **n**"   --- sets how many commands to repeat with "REPEAT " command  
+* "REPEAT_SIZE **n**"   --- sets how many commands to repeat with "REPEAT **n**" command  
 * "DEFAULT_DELAY **n**"   --- sets how many milliseconds to wait between commands  
 * "DEFAULTDELAY **n**"   --- same as DEFAULT_DELAY  
 * "DELAY **n**"   --- waits a specified number of milliseconds  
