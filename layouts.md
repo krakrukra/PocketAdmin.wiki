@@ -2,7 +2,8 @@ If "USE_LAYOUT **s**" pre-configuration command is present, the default
 US keyboard layout is replaced with the new one. You need to have the  
 necessary layout file in /kblayout/ directory and specify its filename  
 as argument to the command, e.g. "USE_LAYOUT fr_FR". Device then will  
-get new layout data from that file.  
+get new layout data from that file. Keep in mind that only underscores  
+and alphanumeric characters can be in the name of these files!  
   
 Keyboard layout files are used as a mapping of ASCII-printable  
 characters (used in payload scripts) into HID keycodes along with  
