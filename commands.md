@@ -26,17 +26,17 @@ but case of the letters doesn't matter. (0x02ac and 0x02AC are the same)
 #### special functionality commands:  
 * "REM **s**"   --- skips to the next line, used for comments  
 * "REPEAT_SIZE **n**"   --- sets how many commands to repeat with "REPEAT **n**" command  
-* "DEFAULT_DELAY **n**"   --- sets how many milliseconds to wait between commands  
-* "DEFAULTDELAY **n**"   --- same as DEFAULT_DELAY  
+* "DEFAULT_DELAY **n**"   --- sets how many milliseconds to wait between all commands  
+* "DEFAULTDELAY **n**"   --- same as "DEFAULT_DELAY **n**"  
 * "DELAY **n**"   --- waits a specified number of milliseconds  
 * "STRING **s**"   --- types in an ASCII-printable character string  
 * "REPEAT **n**"   --- repeats previous command block for a specified number of times  
   
 #### modifier key commands:  
 * "GUI **s**"   --- applies left GUI modifier  
-* "WINDOWS **s**"   --- same as GUI  
+* "WINDOWS **s**"   --- same as "GUI **s**"  
 * "CTRL **s**"   --- applies left CTRL modifier  
-* "CONTROL **s**"   --- same as CTRL  
+* "CONTROL **s**"   --- same as "CTRL **s**"  
 * "SHIFT **s**"   --- applies left SHIFT modifier  
 * "ALT **s**"   --- applies left ALT modifier  
 * "RGUI **s**"   --- applies right GUI modifier  
@@ -45,8 +45,8 @@ but case of the letters doesn't matter. (0x02ac and 0x02AC are the same)
 * "RALT **s**"   --- applies right ALT modifier  
   
 #### press key commands:  
-* "KEYCODE **n**"   --- sends a key by HID keycode
-* "KEYCODE **x**"   --- sends a key by HID keycode  
+* "KEYCODE **n**"   --- sends a key by HID keycode (decimal)  
+* "KEYCODE **x**"   --- sends a key by HID keycode (hex)  
 * "MENU"  
 * "APP"  
 * "ENTER"  
