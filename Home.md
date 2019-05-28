@@ -12,6 +12,7 @@ from there, and then moves on to running some payload file.
 * [commands](https://github.com/krakrukra/PocketAdmin/wiki/commands)  
 * [OS fingerprinter](https://github.com/krakrukra/PocketAdmin/wiki/fingerprinter)  
 * [keyboard layouts](https://github.com/krakrukra/PocketAdmin/wiki/layouts)  
+* [example payloads](https://github.com/krakrukra/PocketAdmin/wiki/examples)  
   
 Some example payloads can be found in /extra/examplePayloads/ but keep in mind  
 that payloads usually need to be modified to fit your target machine (as well  
