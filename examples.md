@@ -1,3 +1,10 @@
+Some example payloads can be found in /extra/examplePayloads/ but keep in mind  
+that payloads usually need to be modified to fit your target machine (as well  
+as your exact requirements), since they heavily depend on OS used, GUI settings,  
+language, hardware capabilities, etc. If you are too lazy to make your own  
+payloads, you can also use payloads originally designed for the USB rubber ducky,  
+or some other badusb that accepts ducky script commands.  
+  
 Each example payload is placed in a dedicated directory, inside of which only  
 corresponding script files and config.txt are included. If necessary, there  
 also might be a readme.md file, explaining in more detail what the payload does.  
