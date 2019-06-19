@@ -47,7 +47,7 @@ of a hex argument 4 symbols, of string 400 symbols.
 * "RCTRL **s**"   --- applies right CTRL modifier to a keystroke  
 * "RSHIFT **s**"   --- applies right SHIFT modifier to a keystroke  
 * "RALT **s**"   --- applies right ALT modifier to a keystroke  
-
+  
 * "GUI"   --- sends left GUI modifier without keycode  
 * "WINDOWS"   --- same as "GUI"  
 * "CTRL"   --- sends left CTRL modifier without keycode  
