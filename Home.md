@@ -16,9 +16,9 @@ as a flash drive (even if you have enabled HID_ONLY_MODE).
 
 Optionally, you can have a config.txt file alongside the payload.txt.  
 This is the file where pre-configuration commands can be placed.  
-The device first reads this file, alters it's behavior based on what
+The device first reads this file, alters it's behavior based on what  
 it found inside, and only then moves on to running some payload file.  
-
+  
 More advanced features like OS fingerprinter or using a different  
 keyboard layout will require some extra files and directories stored on  
 the device. You can find more info about that in dedicated wiki pages.  
