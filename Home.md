@@ -3,8 +3,8 @@ and MSD (flash drive) interfaces. For the most basic use, there must be
 a FAT filesystem on the first partition, and in the root directory there  
 must be a payload.txt file, which contains plaintext commands that the  
 device should execute. These commands will instruct the device to type in  
-a specified string of characters, press a particular key or do some special  
-thing like wait for 500 milliseconds, etc.  
+a specified string of characters, press a particular key combination  
+or do some special thing like wait for 500 milliseconds, etc.  
 
 Normally the payload script (payload.txt) is run whenever you plug the  
 device into a PC. However, you might not want to run the payload absolutely  
