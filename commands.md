@@ -153,7 +153,7 @@ It is possible to use modifier keys with it, for example: "CTRL SHIFT KEYCODE 23
 
 5. You can use up to 4 modifier key commands on one line, with separate keywords  
 for left or right modifier keys. You can have a modifier key pressed without a  
-keycode sent along with it. examples: "CTRL RALT DELETE", "CONTROL SHIFT t", "ALT"  
+keycode sent along with it. Examples: "CTRL RALT DELETE", "CTRL SHIFT t", "ALT"  
 
 6. "HOLD **s**" command only holds modifier keys and no others. It can be  
 used when you need some modifier keys continuously pressed (e.g. while in  
