@@ -49,16 +49,16 @@ ASCII-to-HIDkeycode mapping with a new one.
 For more information check this [wiki page](https://github.com/krakrukra/PocketAdmin/wiki/layouts)  
   
 5. "USE_HIDDEN_REGION" command reads the partition table (must be in MBR  
-format), finds the first block right after the end of first partition and  
-assigns it to be block number 0 for the host machine's read/write commands.  
-This effectively makes the entire first partition and the partition table  
-itself unaccessible by the host machine. In that case you can use the mass  
-storage capability of the device, but without the end user seeing any payload,  
-config, or other files that you use. Maximum size of hidden region is 16MiB,  
-so you might need to edit the partition table before using this command.  
-For example, if first 1MiB of memory contains the partition table and  
-padding area, then the first partition of 15MiB or less can be hidden.  
-If the partition is too large, this command is ignored.  
+format), finds the first block right after the end of first partition and assigns  
+it to be block number 0 for the host machine's read/write commands. This  
+effectively makes the entire first partition and the partition table itself  
+unaccessible by the host machine. In that case you can use the mass storage  
+capability of the device, but without the end user seeing any payload, config,  
+or other files that you use. Maximum size of hidden region is 16MiB, so you  
+might need to edit the partition table before using this command. For example,  
+if first 1MiB of memory contains the partition table and padding area, then  
+the first partition of 15MiB or less can be hidden. If the partition is  
+too large, this command is ignored.  
   
 6. "SHOW_FAKE_CAPACITY **n**" command makes the device lie to the host machine  
 about it's capacity. It takes a decimal nubmer as an argument, which is new fake  
