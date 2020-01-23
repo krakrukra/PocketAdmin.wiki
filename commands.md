@@ -169,13 +169,12 @@ fact it's alternative. That is, you cannot use them simultaneously and if one of
 these commands is encountered in the script, it overwrites any effect that the  
 previous command had. Both commands are used to automatically insert a  
 specified delay (in milliseconds) after subsequent commands. The difference  
-is, "DEFAULT_DELAY **n**" inserts a delay after any script line whatsoever,  
-including "DEFAULT_DELAY **n**" itself, "REM **s**", "DELAY **n**", empty  
-lines, etc; while the "ONACTION_DELAY" only adds delay after "STRING **s**",  
-"HOLD **s**", "RELEASE", or any combination of **press key** and **mouse  
-control** commands. "DEFAULT_DELAY **n**" command only exists for  
-compatibility with ducky script and is not recommended for use in your  
-own scripts.  
+is, "DEFAULT_DELAY **n**" inserts a delay after any script line whatsoever, including  
+"DEFAULT_DELAY **n**" itself, "REM **s**", "DELAY **n**", empty lines, etc;  
+while the "ONACTION_DELAY" only adds delay after "STRING **s**", "HOLD **s**",  
+"RELEASE", or any combination of **press key** and **mouse control** commands.  
+"DEFAULT_DELAY **n**" command only exists for compatibility with ducky script  
+and is not recommended for use in your own scripts.  
   
 5. "ALLOW_EXIT" command provides a means to stop current payload execution. It  
 waits for 1 second while watching for user-initiated capslock toggles. If capslock  
