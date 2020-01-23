@@ -67,7 +67,7 @@ arbitrary combination of **press key** and **mouse control** commands.
 * "RCTRL"   --- applies right CTRL modifier key  
 * "RSHIFT"   --- applies right SHIFT modifier key  
 * "RALT"   --- applies right ALT modifier key  
-  
+*   
 * "KEYCODE **n**"   --- sends a key by HID keycode (decimal)  
 * "KEYCODE **x**"   --- sends a key by HID keycode (hex)  
 * "MENU"   --- key to open a menu (often the same as right click)  
@@ -117,7 +117,7 @@ arbitrary combination of **press key** and **mouse control** commands.
 * "MOUSE_LEFTCLICK"  
 * "MOUSE_RIGHTCLICK"  
 * "MOUSE_MIDCLICK"  
-  
+*   
 * "MOUSE_RIGHT **n**" --- move mouse cursor right by **n** units  
 * "MOUSE_LEFT **n**" --- move mouse cursor left by **n** units  
 * "MOUSE_UP **n**" --- move mouse cursor up by **n** units  
@@ -251,7 +251,7 @@ unlimited, so it can span for the entire length of the payload script. Once the
 "REPEAT_START" command is expected. In case a "REPEAT **n**" command is used  
 without a script block beginning explicitly specified, only the command  
 immediately preceding the "REPAT **n**" will be repeated. Some examples:  
-  
+\
 The following script will run 3 commands right before REPEAT for  
 11 times (once normally + repeated 10 times):  
 "REPEAT\_START"  
@@ -259,7 +259,7 @@ The following script will run 3 commands right before REPEAT for
 "ENTER"  
 "DELAY 300"  
 "REPEAT 10"  
-  
+\
 The following script will run 1 command right before REPEAT for  
 5 times (once normally + repeated 4 times):  
 "CTRL ALT DELETE"  
