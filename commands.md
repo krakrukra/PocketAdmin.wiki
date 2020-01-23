@@ -149,10 +149,11 @@ point in the script. For example, you might be starting up some program, or wait
 for UAC prompt to show up, etc. Depending on the situation it might take a variable  
 amount of time before the next part of the script should be executed. Also, you can  
 use this command whenever you need to mix badusb input and manual input. For  
-example, badusb is logging into some online account, but you need to solve a CAPTCHA;  
-so you pause the payload and solve the CAPTCHA manually, then badusb can continue with  
-the script. Or maybe you are in a BIOS boot menu, but you are not exactly sure in what  
-order the drives will be placed; so you select the drive manually and continue, etc.  
+example, badusb is logging into some online account, but you need to solve a  
+CAPTCHA; so you pause the payload and solve the CAPTCHA manually, then badusb  
+can continue with the script. Or maybe you are in a BIOS boot menu, but you  
+are not exactly sure in what order the drives will be placed; so you select  
+the drive manually and continue, etc.  
   
 3. "WAITFOR_RESET" command waits until the host machine sends a USB reset signal,  
 and is mostly intended to detect a host reboot. Depending on the situation, target  
@@ -178,15 +179,15 @@ own scripts.
   
 5. "ALLOW_EXIT" command provides a means to stop current payload execution. It  
 waits for 1 second while watching for user-initiated capslock toggles. If capslock  
-was pressed 2 or more times, then the payload script will be abandoned and the device  
-will go back to idle state, waiting for user to select some on-demand payload. If  
-capslock toggles were not detected during the delay, payload execution will continue.  
-You should make sure that that the device was successfully initialized before this  
-command is encountered. In fact, usually this command is most useful after some  
-sort of dynamic delay, eg. "WAITFOR_INIT", "ALLOW_EXIT" sequence allows you  
-to have a payload that can be blocked by continuosly tapping on capslock while  
-inserting the device (so you don't have to take the device apart and use  
-MSD-only button for this).  
+was pressed 2 or more times, then the payload script will be abandoned and the  
+device will go back to idle state, waiting for user to select some on-demand  
+payload. If capslock toggles were not detected during the delay, payload execution  
+will continue. You should make sure that that the device was successfully  
+initialized before this command is encountered. In fact, usually this command  
+is most useful after some sort of dynamic delay, eg. "WAITFOR_INIT", "ALLOW_EXIT"  
+sequence allows you to have a payload that can be blocked by continuosly tapping  
+on capslock while inserting the device (so you don't have to take the device  
+apart and use MSD-only button for this).  
   
 6. "STRING_DELAY **n**" command provides you a capability to slow down the rate  
 at which subsequent "STRING **s**" commands will be typing specified characters.  
