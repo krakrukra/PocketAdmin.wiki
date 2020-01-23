@@ -171,7 +171,7 @@ previous command had. Both commands are used to automatically insert a
 specified delay (in milliseconds) after subsequent commands. The difference  
 is, "DEFAULT_DELAY **n**" inserts a delay after any script line whatsoever, including  
 "DEFAULT_DELAY **n**" itself, "REM **s**", "DELAY **n**", empty lines, etc; while the  
-"ONACTION_DELAY" only adds delay after "STRING **s**", "HOLD **s**", "RELEASE",  
+"ONACTION_DELAY **n**" only adds delay after "STRING **s**", "HOLD **s**", "RELEASE",  
 or any combination of **press key** and **mouse control** commands.  
 "DEFAULT_DELAY **n**" command only exists for compatibility with ducky script  
 and is not recommended for use in your own scripts.  
@@ -202,12 +202,12 @@ string is 1000 characters. By default a US-compatible keyboard layout is expecte
 If you have a different layout you need to change this by "USE_LAYOUT **s**"  
 pre-configuration command in config.txt; otherwise symbols from script will not be  
 typed in correctly. If you do have a US-compatible layout but you want to type a  
-string in a different language, you should set the GUI to use your desired  
-language and then use "STRING **s**" command with ASCII symbols that are bound to  
-the same physical keys as the symbols that you are trying to print.  
-For example, if GUI is configured to have RU input, "STRING Dtkjcbgtl CNTKC"  
-command will result in "Велосипед СТЕЛС" string typed. (because you have to  
-press the same key to type 'l' or 'д', same key for 'k' or 'л', etc)  
+string in a different language, you should set the GUI to use your desired language  
+and then use "STRING **s**" command with ASCII symbols that are bound to the same  
+physical keys as the symbols that you are trying to print. For example, if GUI is  
+configured to have RU input, "STRING Dtkjcbgtl CNTKC" command will result in  
+"Велосипед СТЕЛС" string typed. (because you have to press the same key to  
+type 'l' or 'д', same key for 'k' or 'л', etc)  
   
 8. Mouse control commands which have to do with moving the pointer or the  
 wheel take decimal arguments, ranging from 0 to 127. These arguments are  
