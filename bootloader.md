@@ -48,7 +48,8 @@ them, square pad should be on the other side and is not used.
 8. select the /firmware/firmware_13xxx.dfu file  
 9. click on "Upgrade" button (bottom right)  
 10. confirm by clicking "yes"  
-11. pull the device out  
+11. wait for update process to finish  
+12. pull the device out  
   
 ---
   
