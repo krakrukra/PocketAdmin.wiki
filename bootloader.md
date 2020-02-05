@@ -1,3 +1,5 @@
+#### IMPORTANT: for previous 1.2 revision devices, use the [old upgrade process](https://github.com/krakrukra/12004-pocketadmin-wiki)  
+  
 Ever since rev 1.3 release, you do not have to use St-Link V2  
 hardware programmer device for performing firmware updates.  
 You may instead use the DFU bootloader and send new updated  
