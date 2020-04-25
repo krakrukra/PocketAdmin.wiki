@@ -1,4 +1,4 @@
-Some example scripts can be found in **/extra/payloads/**. You should  
+Some example scripts can be found in [/extra/payloads/](https://github.com/krakrukra/PocketAdmin/tree/master/extra/payloads). You should  
 keep in mind that it is not possible to make some one-size-fits-all  
 payloads that will magically do exactly what you want, without you  
 ever touching the code or doing whatever preparations that are needed.  
@@ -20,7 +20,7 @@ to the device and have it run the payload. Keep in mind, however, that
 most of the example payloads expect a US keyboard layout and are intended  
 for a particular operating system. I recommend to always read the readme.md  
 file and also all of the in-script comments before using the examples.  
-The database of layout files is available in **/extra/payloads/layoutTest/kblayout/**  
+The database of layout files is available in [/extra/payloads/layoutTest/kblayout/](https://github.com/krakrukra/PocketAdmin/tree/master/extra/payloads/layoutTest/kblayout)  
   
 Since the command language used by PocketAdmin is based on duckyscript,  
 you can also quite easily reuse payloads that were originally designed  
