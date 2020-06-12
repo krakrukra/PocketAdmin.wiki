@@ -23,11 +23,11 @@ file and also all of the in-script comments before using the examples.
 The database of layout files is available in [/extra/payloads/LayoutTest/kblayout/](https://github.com/krakrukra/PocketAdmin/tree/master/extra/payloads/LayoutTest/kblayout)  
   
 Since the command language used by PocketAdmin is based on duckyscript,  
-you can also quite easily reuse payloads that were originally designed  
-for the [USB rubber ducky](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payloads). Though, you could also take some inspiration  
-from payloads which are not in duckyscript format to begin with, such  
+you can also quite easily reuse payloads that were originally designed for
+the [USB rubber ducky](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payloads), or some of the payloads for [HAK5 bash bunny](https://github.com/hak5/bashbunny-payloads).
+Though, you could also take some inspiration from payloads which are in a very different format to begin with, such  
 as scripts for [arduino style](https://github.com/samratashok/Kautilya) badusb's; if necessary, you can convert  
-them to duckyscript without too much effort. The exact same know-what-you-do    
+them to duckyscript without too much effort. The exact same know-what-you-do  
 precautions apply here; if somebody made a payload back in 2012 for windows7  
 does not necessarily mean that you can blindly copy-paste it and it will work.  
   
