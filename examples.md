@@ -20,7 +20,7 @@ to the device and have it run the payload. Keep in mind, however, that
 most of the example payloads expect a US keyboard layout and are intended  
 for a particular operating system. I recommend to always read the readme.md  
 file and also all of the in-script comments before using the examples.  
-The database of layout files is available in [/extra/payloads/layoutTest/kblayout/](https://github.com/krakrukra/PocketAdmin/tree/master/extra/payloads/layoutTest/kblayout)  
+The database of layout files is available in [/extra/payloads/LayoutTest/kblayout/](https://github.com/krakrukra/PocketAdmin/tree/master/extra/payloads/LayoutTest/kblayout)  
   
 Since the command language used by PocketAdmin is based on duckyscript,  
 you can also quite easily reuse payloads that were originally designed  
