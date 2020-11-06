@@ -219,7 +219,7 @@ setting. Also, host postprocessing might result in eg. "MOUSE_RIGHT 100" not
 being equivalent to "MOUSE_RIGHT 10" executed 10 times in a row. That means you  
 should be extra careful and make correct assumptions about target machine to use  
 mouse control successfully. Commands which have to do with moving mouse pointer  
-on different axies can be combined on a single line, for example,  
+on different axies (or add scroll) can be combined on a single line, for example,  
 "MOUSE_RIGHT 120 MOUSE_DOWN 35 MOUSE_SCROLLUP 47" is a valid command.  
   
 9. Single ASCII-printable character commands are available, which will type  
