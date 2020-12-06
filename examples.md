@@ -7,7 +7,7 @@ settings; your target machine may be substantially faster or slower
 than the intended example machine, etc. Basically, you should not just  
 copy-paste examples, you should actually understand what you are doing.  
 All these example payloads only serve one purpose, which is to give  
-you an idea of how the device can be used. They are intentionally  
+you an idea of how the device can be used. Many of them are intentionally  
 made to be simple and generic. In any kind of real application, you  
 will have to build up your own payload, possibly reusing some of  
 the code or techniques that you have learned from example payloads.  
@@ -15,11 +15,13 @@ the code or techniques that you have learned from example payloads.
 Each example payload is placed in a dedicated directory, inside of which  
 all the relevant files are included, along with a readme.md documentation  
 file which is optional and only exists to explain what the payload does.  
-You may be able to simply copy all the contents inside of such directory  
+Sometimes yo can simply copy all the contents inside of such directory  
 to the device and have it run the payload. Keep in mind, however, that  
 most of the example payloads expect a US keyboard layout and are intended  
-for a particular operating system. I recommend to always read the readme.md  
-file and also all of the in-script comments before using the examples.  
+for a particular operating system. You may also need to make some initial  
+preparation staps, such as setting FAT volume label, etc, before your  
+payload can actually run. I recommend to always read the readme.md file  
+and also all of the in-script comments before using the examples.  
 The database of layout files is available in [/extra/payloads/LayoutTest/kblayout/](https://github.com/krakrukra/PocketAdmin/tree/master/extra/payloads/LayoutTest/kblayout)  
   
 Since the command language used by PocketAdmin is based on duckyscript,  
