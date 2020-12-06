@@ -38,10 +38,10 @@ Always keep in mind, that for everything to work you MUST have
 all the right files in the right places! That means:  
   
 1. If you have any pre-configuration commands, you need to place them  
-separately in a config.txt file in the device's root directory.  
+separately in a **config.txt** file in the device's root directory.  
   
 2. If fingerprinter was not enabled (default), you need to place  
-your script file (payload.txt) in the device's root directory.  
+your script file (**payload.txt**) in the device's root directory.  
   
 3. If fingerprinter was enabled, you need to place your script files  
 (windows.txt, linux.txt, other.txt, etc) in **/fgscript/** directory  
