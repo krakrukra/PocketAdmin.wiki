@@ -189,7 +189,7 @@ appropriate BIOS-specific payload once the power is turned on again.
 4. "SETNUM_ON", "SETNUM_OFF", "SETCAPS_ON", "SETCAPS_OFF", "SETSCROLL_ON",  
 "SETSCROLL_OFF" are commands which will toggle NUMLOCK, CAPSLOCK, SCROLLLOCK  
 keys until their respective LED's are turned ON or OFF. After the necessary  
-LED state is reached, execution moves to the next command it the script.  
+LED state is reached, execution moves to the next command in the script.  
 These commands can be useful eg. when you want to use windows ALT codes, which  
 need the NUMLOCK to be set ON to work reliably, or to make sure CAPSLOCK is  
 turned off before you type some case-sensitive command.  
