@@ -11,14 +11,14 @@ Therefore, **pre-configuration** commands are not intended to be used in
 payload scripts, and instead must be placed in a separate config.txt file.  
 Similarly, normal payload commands are not allowed inside of config.txt  
   
-Pressing the MSD-only button prevents any on-insertion payload execution, but  
-it also disables some **pre-configuration** commands. Specifically, these are  
-"USE_HIDDEN_REGION", "SHOW_FAKE_CAPACITY **n**", "HID_ONLY_MODE" and  
-"READ_ONLY_MODE" commands. The state of the button is read during device  
-initialization, so you actually have to hold it down while inserting the device,  
-and for 1-2 seconds after that. Rebooting into mass storage mode through long  
-capslock toggle sequence (press 20 times or more) has the same effect and  
-allows you to get normal access to device again.  
+Pressing the MSD-only button prevents any on-insertion payload execution,  
+but it also disables some **pre-configuration** commands. Specifically, these  
+are "USE_HIDDEN_REGION", "SHOW_FAKE_CAPACITY **n**", "HID_ONLY_MODE"  
+and "READ_ONLY_MODE" commands. The state of the button is read during  
+device initialization, so you actually have to hold it down while inserting  
+the device, and for 1-2 seconds after that. Rebooting into mass storage mode  
+through long capslock toggle sequence (press 20 times or more) has the same  
+effect and allows you to get normal access to device again.  
   
 ### Below is a complete list of all pre-configuration commands:  
   
